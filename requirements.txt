@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+streamlit
+streamlit-folium
+folium
+geopy
+
+# Only needed in the Colab notebook (not for running the app locally):
+# pyngrok
+# google-cloud-bigquery
